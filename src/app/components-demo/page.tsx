@@ -70,19 +70,7 @@ import {
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { toast } from 'sonner';
 import { Navigation } from '@/components/navigation';
-import {
-  Bell,
-  Settings,
-  User,
-  Edit,
-  Trash2,
-  Check,
-  X,
-  AlertCircle,
-  Info,
-  CheckCircle,
-  AlertTriangle,
-} from 'lucide-react';
+import { Bell, Settings, User, Edit, Info, AlertCircle } from 'lucide-react';
 
 export default function ComponentsDemo() {
   const [sliderValue, setSliderValue] = useState([50]);

@@ -7,10 +7,12 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
+import { Navigation } from '@/components/navigation';
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-gradient-primary">
+      <Navigation currentPage="Dashboard" />
       <div className="container mx-auto px-8 py-16">
         <main className="flex flex-col items-center justify-center min-h-[80vh] text-center space-y-8">
           <div className="space-y-4">
